@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GuessNum", "guessNum\GuessNum.csproj", "{8C849E8B-4C80-4E12-93A7-717E332B1107}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "方案項目", "方案項目", "{8DDC4786-5FC8-F15C-1CA5-9F41FD4BEB75}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+		README.md = README.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8C849E8B-4C80-4E12-93A7-717E332B1107}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8C849E8B-4C80-4E12-93A7-717E332B1107}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8C849E8B-4C80-4E12-93A7-717E332B1107}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8C849E8B-4C80-4E12-93A7-717E332B1107}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6E17979-9060-44FB-8D77-825C1F066D16}
+	EndGlobalSection
+EndGlobal
